@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://image.cookhug.ggff.net/schema/platform-spec.schema.json",
+  "$id": "https://checkmainimage.com/schema/platform-spec.schema.json",
   "title": "Marketplace main image spec",
   "type": "object",
   "required": [
