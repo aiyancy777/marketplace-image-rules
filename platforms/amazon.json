@@ -1,0 +1,60 @@
+{
+  "key": "amazon",
+  "name": "Amazon",
+  "minEdge": 1000,
+  "maxEdge": 10000,
+  "recommended": "2000x2000",
+  "square": false,
+  "maxMB": 10,
+  "format": [
+    "image/jpeg",
+    "image/png"
+  ],
+  "background": "RGB 255,255,255",
+  "backgroundMode": "pure-white",
+  "backgroundTolerance": 250,
+  "productFill": 0.85,
+  "fillMin": 0.7,
+  "fillMax": 0.98,
+  "source": "https://sellercentral.amazon.com/gp/help/external/1881",
+  "verified": "2026-12-20",
+  "note": "Official Product image requirements (help page 1881). Pure white is mandatory; 85% product fill.",
+  "checks": [
+    {
+      "id": "background",
+      "title": "Pure white background",
+      "requirement": "RGB 255,255,255",
+      "reliability": "reliable"
+    },
+    {
+      "id": "size",
+      "title": "Image dimensions",
+      "requirement": "Long edge >= 1000 px (2000x2000 recommended)",
+      "reliability": "reliable"
+    },
+    {
+      "id": "fill",
+      "title": "Product fill ratio",
+      "requirement": "About 85% of the frame",
+      "reliability": "estimate"
+    },
+    {
+      "id": "watermark",
+      "title": "No watermark / text / border",
+      "requirement": "None",
+      "reliability": "review"
+    },
+    {
+      "id": "props",
+      "title": "No extra objects or props",
+      "requirement": "Main image shows the product only",
+      "reliability": "review"
+    },
+    {
+      "id": "file",
+      "title": "Format & file size",
+      "requirement": "JPG or PNG, < 10 MB",
+      "reliability": "reliable"
+    }
+  ]
+}

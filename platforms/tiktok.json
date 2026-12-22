@@ -1,0 +1,60 @@
+{
+  "key": "tiktok",
+  "name": "TikTok Shop",
+  "minEdge": 600,
+  "maxEdge": null,
+  "recommended": "600x600 minimum (no official recommended size)",
+  "square": true,
+  "maxMB": null,
+  "format": [
+    "image/jpeg",
+    "image/png"
+  ],
+  "background": "Solid colour, white preferred",
+  "backgroundMode": "solid",
+  "backgroundTolerance": 250,
+  "productFill": 0.6,
+  "fillMin": 0.55,
+  "fillMax": 0.99,
+  "source": "https://www.tiktokshopglobalselling.com/zh-cn/newsroom/detail/079ed796-9809-4598-94d8-039176730296",
+  "verified": "2026-12-20",
+  "note": "SEA cross-border publishing rules + seller university guides (SEA / JP / US / MX). Market and category exceptions apply: MX requires pure white; video cap 100MB (US guide says 5MB); home-textile category >=800x800, recommends 1280x1280.",
+  "checks": [
+    {
+      "id": "background",
+      "title": "Background",
+      "requirement": "Solid colour; pure white required in some markets (e.g. MX)",
+      "reliability": "reliable"
+    },
+    {
+      "id": "size",
+      "title": "Image dimensions",
+      "requirement": "At least 600 x 600 px, square (max 9 square images per product)",
+      "reliability": "reliable"
+    },
+    {
+      "id": "fill",
+      "title": "Product fill ratio",
+      "requirement": "Product covers at least 60% of the frame; full front view, no cropping",
+      "reliability": "estimate"
+    },
+    {
+      "id": "watermark",
+      "title": "No watermark / text / border",
+      "requirement": "No logo, text, border, watermark or pattern in the background",
+      "reliability": "review"
+    },
+    {
+      "id": "props",
+      "title": "Product-only front view",
+      "requirement": "Main image shows the full front of the product alone",
+      "reliability": "review"
+    },
+    {
+      "id": "file",
+      "title": "Format & file size",
+      "requirement": "No official static-image format / size limit in the seller guides",
+      "reliability": "review"
+    }
+  ]
+}

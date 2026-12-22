@@ -1,0 +1,60 @@
+{
+  "key": "shopee",
+  "name": "Shopee",
+  "minEdge": 500,
+  "maxEdge": null,
+  "recommended": "500x500 minimum (no official recommended size)",
+  "square": true,
+  "maxMB": 2,
+  "format": [
+    "image/jpeg",
+    "image/png"
+  ],
+  "background": "Solid colour, white preferably",
+  "backgroundMode": "solid",
+  "backgroundTolerance": 250,
+  "productFill": 0.6,
+  "fillMin": 0.55,
+  "fillMax": 0.99,
+  "source": "https://deo.shopeemobile.com/shopee/seller/seller_cms/be030f113137316614579eda0aa354fe/SG%20Mall%20Guidelines%202020.pdf",
+  "verified": "2026-12-20",
+  "note": "Shopee Mall Listing Guidelines + seller education hub (TW) + bulk upload manual. Fill ratio differs by document/market: 60% Mall cover, 70% listing-quality guide, 80% TW seller centre. No official 1024x1024 or 3:4 requirement in first-party sources.",
+  "checks": [
+    {
+      "id": "background",
+      "title": "Background",
+      "requirement": "Solid colour, white preferably (Mall cover image)",
+      "reliability": "reliable"
+    },
+    {
+      "id": "size",
+      "title": "Image dimensions",
+      "requirement": "At least 500 x 500 px, >= 72 dpi, square 1:1 cover image",
+      "reliability": "reliable"
+    },
+    {
+      "id": "fill",
+      "title": "Product fill ratio",
+      "requirement": ">= 60% of frame (Mall cover); 70-80% in some market guides",
+      "reliability": "estimate"
+    },
+    {
+      "id": "watermark",
+      "title": "No watermark / text / border",
+      "requirement": "No watermark, montage, border or text; logo top-left only, <= 10% of frame",
+      "reliability": "review"
+    },
+    {
+      "id": "props",
+      "title": "Product-only cover image",
+      "requirement": "Full product in frame, no cropping; at least 3 non-duplicate images per listing",
+      "reliability": "review"
+    },
+    {
+      "id": "file",
+      "title": "Format & file size",
+      "requirement": "JPG or PNG, < 2 MB (max 9 images per product)",
+      "reliability": "reliable"
+    }
+  ]
+}

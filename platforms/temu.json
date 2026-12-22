@@ -1,0 +1,64 @@
+{
+  "key": "temu",
+  "name": "Temu",
+  "minEdge": 800,
+  "maxEdge": null,
+  "recommended": "800x800 minimum (non-apparel); 1340x1785 apparel (3:4)",
+  "square": true,
+  "maxMB": 3,
+  "format": [
+    "image/jpeg",
+    "image/png"
+  ],
+  "background": "Solid colour; pure white recommended",
+  "backgroundMode": "solid",
+  "backgroundTolerance": 250,
+  "productFill": null,
+  "fillMin": null,
+  "fillMax": null,
+  "softChecks": [
+    "background",
+    "fill"
+  ],
+  "source": "https://partner.temu.com/documentation?menu_code=38e79b35d2cb463d85619c1c786dd303&sub_menu_code=d7943785ff2e4185976170f07924256e",
+  "verified": "2026-12-22",
+  "note": "Temu Partner Platform, Developer Guide > Product Listing Instructions: Non-Apparel Carousel Images 3-10, aspect ratio 1:1, width >=800 px, height >=800 px, <=3 MB, JPEG/JPG/PNG; Apparel Carousel Images 3-10, aspect ratio 3:4, width >=1340 px, height >=1785 px, <=3 MB, JPEG/JPG/PNG; Product Description images <=50, aspect ratio >=1:3, width/height >=480 px, <=3 MB; Product Video <=1, <=60 s, >=720P, <=100 MB. The listing documentation fixes no fill ratio and no mandatory background colour - confirm category guidance in Seller Center.",
+  "checks": [
+    {
+      "id": "background",
+      "title": "Background",
+      "requirement": "Solid colour; pure white recommended",
+      "reliability": "reliable"
+    },
+    {
+      "id": "size",
+      "title": "Image dimensions",
+      "requirement": "Square 1:1, at least 800 x 800 px (apparel 3:4, at least 1340 x 1785 px)",
+      "reliability": "reliable"
+    },
+    {
+      "id": "fill",
+      "title": "Product fill ratio",
+      "requirement": "No fill ratio fixed in Temu listing docs - keep the whole product in frame",
+      "reliability": "estimate"
+    },
+    {
+      "id": "watermark",
+      "title": "Watermark / text / border",
+      "requirement": "None",
+      "reliability": "review"
+    },
+    {
+      "id": "props",
+      "title": "Product and props",
+      "requirement": "First carousel image shows the product itself; 3-10 images per SKU",
+      "reliability": "review"
+    },
+    {
+      "id": "file",
+      "title": "Format & file size",
+      "requirement": "JPEG, JPG or PNG, <= 3 MB",
+      "reliability": "reliable"
+    }
+  ]
+}

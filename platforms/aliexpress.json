@@ -1,0 +1,67 @@
+{
+  "key": "aliexpress",
+  "name": "AliExpress",
+  "minEdge": 800,
+  "maxEdge": null,
+  "recommended": "800x800 minimum (ratio 1:1 to 1:1.3)",
+  "square": false,
+  "aspectMin": 0.75,
+  "aspectMax": 1.02,
+  "aspectNote": "This platform accepts ratios from 1:1 to 1:1.3 (square or portrait; 3:4 included).",
+  "maxMB": 5,
+  "format": [
+    "image/jpeg",
+    "image/png"
+  ],
+  "background": "White or clean solid background recommended",
+  "backgroundMode": "solid",
+  "backgroundTolerance": 250,
+  "productFill": null,
+  "fillMin": null,
+  "fillMax": null,
+  "softChecks": [
+    "background",
+    "fill"
+  ],
+  "source": "https://rule.aliexpress.com/rule-channels/36963666/289329595",
+  "verified": "2026-12-22",
+  "note": "Global AliExpress product posting specification (rule.aliexpress.com), section 4 Image rules: image ratio between 1:1 and 1:1.3, pixels above 800x800, file size no more than 5 MB, at least 2 images with 5 recommended; white-background and lifestyle images are recommended to improve conversion; SKU images must match the selected SKU. The published rule phrases the size / ratio / 5 MB wording as \"recommended to meet\" (建议满足).",
+  "checks": [
+    {
+      "id": "background",
+      "title": "Background",
+      "requirement": "White or clean solid background recommended",
+      "reliability": "reliable"
+    },
+    {
+      "id": "size",
+      "title": "Image dimensions",
+      "requirement": "Above 800 x 800 px; ratio 1:1 to 1:1.3",
+      "reliability": "reliable"
+    },
+    {
+      "id": "fill",
+      "title": "Product fill ratio",
+      "requirement": "No fill ratio in the official rule - keep the product centred and fully visible",
+      "reliability": "estimate"
+    },
+    {
+      "id": "watermark",
+      "title": "Watermark / text / border",
+      "requirement": "None - no misleading text, border or collage",
+      "reliability": "review"
+    },
+    {
+      "id": "props",
+      "title": "Product and SKU match",
+      "requirement": "Image reflects the product and the selected SKU",
+      "reliability": "review"
+    },
+    {
+      "id": "file",
+      "title": "Format & file size",
+      "requirement": "JPG, JPEG or PNG, <= 5 MB",
+      "reliability": "reliable"
+    }
+  ]
+}
