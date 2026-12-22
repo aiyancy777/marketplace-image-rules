@@ -2,7 +2,7 @@
 
 An open, versioned snapshot of the main-image requirements for **Amazon, TikTok Shop, Shopee, Temu and AliExpress**, collected from each marketplace's own documentation.
 
-These are the same numbers the free browser-local checker at **https://image.cookhug.ggff.net/** uses. No account, no upload, no tracking — just the rules, in JSON you can diff.
+These are the same numbers the free browser-local checker at **https://checkmainimage.com/** uses. No account, no upload, no tracking — just the rules, in JSON you can diff.
 
 > Not affiliated with, endorsed by, or sponsored by Amazon, TikTok, Shopee, Temu or AliExpress. Marketplace rules change; every record carries a `source` URL and a `verified` date — re-check before relying on a value.
 
@@ -74,7 +74,7 @@ for key, spec in rules["platforms"].items():
 
 - `version` follows `YYYY.MM.N` and changes only when a published number changes; `verified` is the date the official page was re-read.
 - Changes are append-only history in `CHANGELOG.md`; every platform file keeps its own `source` and `verified`.
-- This repository is generated from the working rules of https://image.cookhug.ggff.net/ — the live site (`/rules`, `/llms.txt`) and this JSON stay in sync.
+- This repository is generated from the working rules of https://checkmainimage.com/ — the live site (`/rules`, `/llms.txt`) and this JSON stay in sync.
 
 ## License
 
